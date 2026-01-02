@@ -52,9 +52,10 @@ User Query → Agent (LLM) → Tool Selection → Tool Execution → Response Sy
 
 ### Example: Multi-Tool Query
 
-**User asks**: *"What's the current Bitcoin price and what's 5% of that value?"*
+**User asks**: _"What's the current Bitcoin price and what's 5% of that value?"_
 
 **Agent workflow:**
+
 1. Uses **WebSearch** → Finds current Bitcoin price ($45,000)
 2. Uses **Calculator** → Calculates 5% of $45,000 = $2,250
 3. Synthesizes answer with both pieces of information
@@ -99,21 +100,25 @@ The application will open at `http://localhost:8501`
 ## 💡 Example Queries
 
 ### Information Retrieval
+
 - "What are the latest developments in quantum computing?"
 - "Who won the Nobel Prize in Literature last year?"
 - "What's the weather forecast for Tokyo?"
 
 ### Calculations
+
 - "Calculate the compound interest on $50,000 at 6% annual rate for 15 years"
 - "What's the square root of 256 times 12?"
 - "Calculate the area of a circle with radius 7.5"
 
 ### Multi-Tool Queries
+
 - "Search for Tesla's stock price and calculate what 100 shares would cost"
 - "Find the population of India and calculate how many times it fits into the world population"
 - "What's the current time in UTC and how many hours until midnight?"
 
 ### Research Tasks
+
 - "Compare the GDP of USA, China, and Germany"
 - "Explain quantum entanglement and give me the latest research on it"
 - "Who invented the telephone and when was the patent filed?"
@@ -133,24 +138,28 @@ ai-research-agent/
 ## 🔧 Available Tools
 
 ### 1. Web Search 🌐
+
 - **Purpose**: Search the internet for current information
 - **Use Cases**: News, current events, prices, weather, recent data
 - **Backend**: DuckDuckGo Search API
 
 ### 2. Calculator 🧮
+
 - **Purpose**: Perform mathematical calculations
-- **Supported Operations**: 
-  - Basic: +, -, *, /, **
+- **Supported Operations**:
+  - Basic: +, -, \*, /, \*\*
   - Functions: sqrt, sin, cos, tan, log, exp
   - Constants: pi, e
 - **Example**: `sqrt(144) * 5 + 10`
 
 ### 3. Wikipedia 📚
+
 - **Purpose**: Retrieve encyclopedic information
 - **Use Cases**: Biographies, historical events, scientific concepts
 - **Backend**: Wikipedia API
 
 ### 4. Current Time 🕐
+
 - **Purpose**: Get current date and time
 - **Format**: YYYY-MM-DD HH:MM:SS
 
@@ -195,17 +204,21 @@ custom_tool = Tool(
 ## 🎓 Technical Highlights
 
 ### Function Calling
+
 Uses OpenAI's function calling feature to dynamically select and execute tools based on natural language input.
 
 ### Agent Architecture
+
 Implements LangChain's `create_openai_tools_agent` for sophisticated tool orchestration.
 
 ### Error Handling
+
 - Graceful handling of tool failures
 - Parsing error recovery
 - API rate limit management
 
 ### Conversation Memory
+
 Maintains chat history using `MessagesPlaceholder` for context-aware responses.
 
 ## 🔒 Security & Privacy
@@ -257,6 +270,7 @@ CMD ["streamlit", "run", "app.py", "--server.port=8501"]
 ## 🤝 Contributing
 
 Contributions welcome! Areas for improvement:
+
 - Additional tool integrations
 - Enhanced error handling
 - UI/UX improvements
@@ -269,6 +283,7 @@ MIT License - see LICENSE file for details
 ## 👤 Author
 
 **Murtaza Ali Imtiaz**
+
 - LinkedIn: [LinkedIn](https://linkedin.com/in/murtazai)
 - GitHub: [@murtazaai](https://github.com/murtazaai)
 - Portfolio: [murtazai.com](https://murtazai.com)
@@ -286,13 +301,3 @@ MIT License - see LICENSE file for details
 - [LangChain Agents Documentation](https://python.langchain.com/docs/modules/agents/)
 - [OpenAI Function Calling Guide](https://platform.openai.com/docs/guides/function-calling)
 - [Building Agentic Systems](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/)
-
----
-
-⭐ **If you find this project useful, please star it!**
-
-**Questions?** Open an issue or reach out on LinkedIn.
-
-## 🏷️ Keywords
-
-AI Agent | LangChain | Function Calling | Tool Use | OpenAI | Autonomous AI | Multi-Agent Systems | Agentic AI | RAG | LLM Applications
